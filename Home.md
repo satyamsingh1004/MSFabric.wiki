@@ -4,4 +4,8 @@
 * One important feature of OneLake is the ability to create shortcuts, which are embedded references within OneLake that point to other files or storage locations. Shortcuts allow you to quickly source your existing cloud data without having to copy it
 * Fabric administration is centralized in the admin center. In the admin center you can manage groups and permissions, configure data sources and gateways, and monitor usage and performance.
 * Your Fabric tenant is natively integrated with Microsoft Purview Information Protection. Fabric uses Microsoft Purview Information Protection’s sensitivity labels to help your organization classify and protect sensitive data, from ingestion to export.
+* Microsoft Fabric must be enabled for your organization. The permissions required to enable Fabric are either:
+  ** Fabric admin
+  ** Power Platform admin
+  ** Microsoft 365 admin
 
