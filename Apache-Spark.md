@@ -10,4 +10,5 @@
 * The Spark catalog is a metastore for relational data objects such as views and tables. 
 * In Microsoft Fabric, data for managed tables is stored in the Tables storage location shown in your data lake, and any tables created using Spark are listed there.
 * The Spark catalog supports tables based on files in various formats. The preferred format in Microsoft Fabric is delta
+* You can create tables based on multiple file formats (including CSV, Parquet, Avro, and others) but delta lake is a Spark technology that adds relational database capabilities to tables;including support for transactions, row versioning, and other useful features.
 * 
