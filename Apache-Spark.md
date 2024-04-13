@@ -1,0 +1,2 @@
+* In Microsoft Fabric, each workspace is assigned a Spark cluster. An administrator can manage settings for the Spark cluster in the Data Engineering/Science section of the workspace settings.
+* In order to set additional default libraries or persist library specifications for code items, you need workspace admin permissions to create an environment and set the default environment for the workspace.
