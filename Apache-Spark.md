@@ -11,4 +11,7 @@
 * In Microsoft Fabric, data for managed tables is stored in the Tables storage location shown in your data lake, and any tables created using Spark are listed there.
 * The Spark catalog supports tables based on files in various formats. The preferred format in Microsoft Fabric is delta
 * You can create tables based on multiple file formats (including CSV, Parquet, Avro, and others) but delta lake is a Spark technology that adds relational database capabilities to tables;including support for transactions, row versioning, and other useful features.
-* 
+* Delta Lake is an open-source storage layer that adds relational database semantics to Spark-based data lake processing.
+*  atomicity (transactions complete as a single unit of work), consistency (transactions leave the database in a consistent state), isolation (in-process transactions can't interfere with one another), and durability (when a transaction completes, the changes it made are persisted).
+*When using a delta table as a streaming source, only append operations can be included in the stream. Data modifications will cause an error unless you specify the ignoreChanges or ignoreDeletes option.
+* The files for managed table are stored in the Tables folder in the OneLake storage for the lakehouse. 
