@@ -13,4 +13,5 @@
 * In Microsoft Fabric, Dataflows (Gen2) connect to various data sources and perform transformations in Power Query Online.
 * In a data warehouse, the dimension data is generally de-normalized to reduce the number of joins required to query the data.
 * New tables in the Lakehouse are automatically added to the default semantic model.
+* Use the New report button to create a new Power BI report from the contents of your entire data warehouse. 
 
