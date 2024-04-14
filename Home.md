@@ -11,4 +11,5 @@
 * Fabric can be enabled at the tenant level or capacity level, meaning that it can be enabled for the entire organization or for specific groups of users.
 * All Fabric items (lakehouses, notebooks, pipelines, etc.) are stored in OneLake and accessed via Fabric workspaces. Workspaces must be in Premium capacity to use Fabric. 
 * In Microsoft Fabric, Dataflows (Gen2) connect to various data sources and perform transformations in Power Query Online.
+* In a data warehouse, the dimension data is generally de-normalized to reduce the number of joins required to query the data.
 
